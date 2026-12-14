@@ -2,10 +2,9 @@
 
 Ahora mismo me encuentro de forma personal:
 
-- **Colaborando en:** El desarrollo de la Web App: [elplandecupido.es](https://elplandecupido.es).
+- **Colaborando en:** El desarrollo de la Web App: [elplandecupido.es](https://elplandecupido.es). Participo en el desarrollo del frontend.
 - **Trabajando en:** Un proyecto autocontenido para institutos para organizar mejor entre profesores y alumnos empresas de práctricas
 - **Aprendiendo:** Godot Engine y optimización de despliegues con Docker y Podman.
-- **Productor jefe:** En atomiclemonstudio
 - **Ubicación:** Cádiz, España
 
 ---
